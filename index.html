@@ -1,0 +1,706 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Waterproof Womens Slip-On Boots - Premium Fashion Boots</title>
+    <meta name="description" content="Stylish & Lightweight Women's Waterproof Slip-On Mid-Calf Boots. Diskon 44% hari ini! Tersedia warna PINK & BLACK. Garansi 30 hari.">
+    <meta name="keywords" content="sepatu boots wanita, waterproof boots, slip on boots, sepatu fashion, premium boots">
+    
+    <!-- Favicon -->
+    <link rel="icon" type="image/x-icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'%3E%3Ctext y='.9em' font-size='90'%3E👢%3C/text%3E%3C/svg%3E">
+    
+    <!-- Tailwind CSS -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;500;600;700;800;900&family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    
+    <!-- AOS Animation -->
+    <link href="https://unpkg.com/aos@2.3.1/dist/aos.css" rel="stylesheet">
+    
+    <!-- Feather Icons -->
+    <script src="https://unpkg.com/feather-icons"></script>
+    
+    <!-- Anime.js -->
+    <script src="https://cdn.jsdelivr.net/npm/animejs/lib/anime.iife.min.js"></script>
+    
+    <!-- Custom Styles -->
+    <style>
+        :root {
+            --black: #000000;
+            --charcoal: #36454f;
+            --gold: #d4af37;
+            --champagne: #f7e7ce;
+            --white: #ffffff;
+        }
+        
+        body {
+            font-family: 'Inter', sans-serif;
+            scroll-behavior: smooth;
+        }
+        
+        .font-display {
+            font-family: 'Playfair Display', serif;
+        }
+        
+        .glass-effect {
+            background: rgba(255, 255, 255, 0.1);
+            backdrop-filter: blur(10px);
+            border: 1px solid rgba(255, 255, 255, 0.2);
+        }
+        
+        .gold-gradient {
+            background: linear-gradient(135deg, #d4af37, #f7e7ce);
+        }
+        
+        .hero-overlay {
+            background: linear-gradient(135deg, rgba(0, 0, 0, 0.7), rgba(54, 69, 79, 0.3));
+        }
+        
+        .btn-primary {
+            background: linear-gradient(135deg, #d4af37, #f7e7ce);
+            transition: all 0.3s ease;
+            position: relative;
+            overflow: hidden;
+        }
+        
+        .btn-primary:hover {
+            transform: translateY(-2px);
+            box-shadow: 0 10px 30px rgba(212, 175, 55, 0.4);
+        }
+        
+        .btn-primary:active {
+            transform: translateY(0);
+        }
+        
+        .price-tag {
+            position: relative;
+            display: inline-block;
+        }
+        
+        .price-tag .original {
+            text-decoration: line-through;
+            opacity: 0.6;
+        }
+        
+        .price-tag .discount {
+            color: var(--gold);
+            font-weight: 700;
+            font-size: 1.5rem;
+        }
+        
+        .feature-card {
+            transition: all 0.3s ease;
+        }
+        
+        .feature-card:hover {
+            transform: translateY(-5px);
+            box-shadow: 0 10px 30px rgba(0, 0, 0, 0.1);
+        }
+        
+        .gallery-item {
+            transition: all 0.3s ease;
+            cursor: pointer;
+        }
+        
+        .gallery-item:hover {
+            transform: scale(1.05);
+        }
+        
+        .countdown-box {
+            background: rgba(212, 175, 55, 0.1);
+            border: 1px solid var(--gold);
+            border-radius: 8px;
+            padding: 1rem;
+            text-align: center;
+        }
+        
+        .form-glass {
+            background: rgba(255, 255, 255, 0.05);
+            backdrop-filter: blur(20px);
+            border: 1px solid rgba(255, 255, 255, 0.1);
+            border-radius: 16px;
+            padding: 2rem;
+        }
+        
+        .sticky-cta {
+            position: fixed;
+            bottom: 20px;
+            right: 20px;
+            z-index: 1000;
+            transform: translateY(100px);
+            transition: transform 0.3s ease;
+        }
+        
+        .sticky-cta.show {
+            transform: translateY(0);
+        }
+        
+        .loading-shimmer {
+            background: linear-gradient(90deg, #f0f0f0 25%, #e0e0e0 50%, #f0f0f0 75%);
+            background-size: 200% 100%;
+            animation: shimmer 2s infinite;
+        }
+        
+        @keyframes shimmer {
+            0% { background-position: -200% 0; }
+            100% { background-position: 200% 0; }
+        }
+        
+        .trust-badge {
+            display: inline-flex;
+            align-items: center;
+            gap: 0.5rem;
+            padding: 0.5rem 1rem;
+            background: rgba(255, 255, 255, 0.1);
+            border-radius: 50px;
+            font-size: 0.875rem;
+            margin: 0.25rem;
+        }
+        
+        .size-selector {
+            display: inline-flex;
+            align-items: center;
+            justify-content: center;
+            width: 60px;
+            height: 60px;
+            border: 2px solid var(--charcoal);
+            border-radius: 50%;
+            cursor: pointer;
+            transition: all 0.3s ease;
+        }
+        
+        .size-selector:hover,
+        .size-selector.active {
+            border-color: var(--gold);
+            background: var(--gold);
+            color: var(--white);
+        }
+        
+        .whatsapp-float {
+            position: fixed;
+            bottom: 90px;
+            right: 20px;
+            background: #25D366;
+            color: white;
+            width: 60px;
+            height: 60px;
+            border-radius: 50%;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            box-shadow: 0 4px 20px rgba(37, 211, 102, 0.4);
+            transition: all 0.3s ease;
+            z-index: 1000;
+        }
+        
+        .whatsapp-float:hover {
+            transform: scale(1.1);
+            box-shadow: 0 6px 30px rgba(37, 211, 102, 0.6);
+        }
+        
+        /* Custom scrollbar */
+        ::-webkit-scrollbar {
+            width: 8px;
+        }
+        
+        ::-webkit-scrollbar-track {
+            background: var(--charcoal);
+        }
+        
+        ::-webkit-scrollbar-thumb {
+            background: var(--gold);
+            border-radius: 4px;
+        }
+        
+        /* Lightbox styles */
+        .lightbox {
+            position: fixed;
+            top: 0;
+            left: 0;
+            width: 100%;
+            height: 100%;
+            background: rgba(0, 0, 0, 0.9);
+            display: none;
+            align-items: center;
+            justify-content: center;
+            z-index: 2000;
+        }
+        
+        .lightbox img {
+            max-width: 90%;
+            max-height: 90%;
+            border-radius: 8px;
+        }
+        
+        .close-lightbox {
+            position: absolute;
+            top: 20px;
+            right: 20px;
+            color: white;
+            font-size: 2rem;
+            cursor: pointer;
+        }
+        
+        /* Responsive adjustments */
+        @media (max-width: 768px) {
+            .hero-text {
+                font-size: 2.5rem;
+            }
+            
+            .countdown-box {
+                margin: 0.5rem;
+            }
+        }
+    </style>
+</head>
+<body class="bg-gray-50">
+    <!-- Navigation -->
+    <nav class="fixed top-0 w-full bg-white/90 backdrop-blur-md shadow-sm z-50">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="flex justify-between items-center h-16">
+                <div class="flex items-center">
+                    <h1 class="font-display text-2xl font-bold text-gray-900">Premium Boots</h1>
+                </div>
+                <div class="hidden md:flex space-x-8">
+                    <a href="#features" class="text-gray-700 hover:text-yellow-600 transition">Fitur</a>
+                    <a href="#gallery" class="text-gray-700 hover:text-yellow-600 transition">Galeri</a>
+                    <a href="#order" class="text-gray-700 hover:text-yellow-600 transition">Pesan</a>
+                </div>
+                <button class="md:hidden" id="mobile-menu-btn">
+                    <i data-feather="menu" class="w-6 h-6"></i>
+                </button>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section class="relative min-h-screen flex items-center justify-center overflow-hidden">
+        <video autoplay muted loop class="absolute inset-0 w-full h-full object-cover">
+            <source src="https://goods-vod.kwcdn.com/goods-video/45e5293953dd77915aa435e25576bd80c0eb4bdd.f30.mp4" type="video/mp4">
+        </video>
+        <div class="hero-overlay absolute inset-0"></div>
+        
+        <div class="relative z-10 text-center text-white px-4 max-w-4xl mx-auto">
+            <h1 class="hero-text font-display text-4xl md:text-7xl font-bold mb-6" data-aos="fade-up">
+                Waterproof Womens<br>
+                <span class="text-yellow-400">Slip-On Boots</span>
+            </h1>
+            <p class="text-xl md:text-2xl mb-8 opacity-90" data-aos="fade-up" data-aos-delay="200">
+                Stylish & Lightweight • Waterproof • All-Season Comfort
+            </p>
+            
+            <div class="flex flex-col md:flex-row items-center justify-center gap-4 mb-8" data-aos="fade-up" data-aos-delay="400">
+                <div class="price-tag">
+                    <span class="original text-lg">Rp 399.000</span>
+                    <span class="discount ml-2">Rp 225.000</span>
+                </div>
+                <span class="bg-red-500 text-white px-3 py-1 rounded-full text-sm font-bold">-44% OFF</span>
+            </div>
+            
+            <div class="flex flex-wrap justify-center gap-4 mb-8" data-aos="fade-up" data-aos-delay="600">
+                <div class="trust-badge">
+                    <i data-feather="shield" class="w-4 h-4"></i>
+                    <span>Garansi 30 Hari</span>
+                </div>
+                <div class="trust-badge">
+                    <i data-feather="truck" class="w-4 h-4"></i>
+                    <span>Free Ongkir</span>
+                </div>
+                <div class="trust-badge">
+                    <i data-feather="star" class="w-4 h-4"></i>
+                    <span>4.9/5 Rating</span>
+                </div>
+            </div>
+            
+            <button class="btn-primary text-lg px-8 py-4 rounded-full font-semibold" data-aos="fade-up" data-aos-delay="800" onclick="scrollToOrder()">
+                Pesan Sekarang
+            </button>
+        </div>
+    </section>
+
+    <!-- Countdown Timer -->
+    <section class="bg-gradient-to-r from-gray-900 to-gray-700 py-4">
+        <div class="max-w-7xl mx-auto px-4">
+            <div class="text-center text-white">
+                <h3 class="text-sm uppercase tracking-wide mb-2">Promo Berakhir Dalam</h3>
+                <div class="flex justify-center gap-4" id="countdown">
+                    <div class="countdown-box">
+                        <div class="text-2xl font-bold" id="hours">24</div>
+                        <div class="text-xs">Jam</div>
+                    </div>
+                    <div class="countdown-box">
+                        <div class="text-2xl font-bold" id="minutes">00</div>
+                        <div class="text-xs">Menit</div>
+                    </div>
+                    <div class="countdown-box">
+                        <div class="text-2xl font-bold" id="seconds">00</div>
+                        <div class="text-xs">Detik</div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Features Section -->
+    <section id="features" class="py-20 bg-white">
+        <div class="max-w-7xl mx-auto px-4">
+            <h2 class="font-display text-4xl font-bold text-center mb-4" data-aos="fade-up">
+                Kenapa Memilih Boots Kami?
+            </h2>
+            <p class="text-center text-gray-600 mb-12" data-aos="fade-up" data-aos-delay="200">
+                Desain premium dengan kualitas terbaik untuk kenyamanan sepanjang hari
+            </p>
+            
+            <div class="grid md:grid-cols-3 gap-8">
+                <div class="feature-card bg-white p-8 rounded-2xl shadow-lg" data-aos="fade-up" data-aos-delay="100">
+                    <div class="w-16 h-16 gold-gradient rounded-full flex items-center justify-center mb-4">
+                        <i data-feather="droplet" class="w-8 h-8 text-white"></i>
+                    </div>
+                    <h3 class="font-display text-xl font-semibold mb-2">100% Waterproof</h3>
+                    <p class="text-gray-600">Tahan air dalam segala kondisi cuaca. Tetap nyaman meski hujan deras.</p>
+                </div>
+                
+                <div class="feature-card bg-white p-8 rounded-2xl shadow-lg" data-aos="fade-up" data-aos-delay="200">
+                    <div class="w-16 h-16 gold-gradient rounded-full flex items-center justify-center mb-4">
+                        <i data-feather="feather" class="w-8 h-8 text-white"></i>
+                    </div>
+                    <h3 class="font-display text-xl font-semibold mb-2">Lightweight Design</h3>
+                    <p class="text-gray-600">Desain ringan yang tidak membebani langkah Anda sepanjang hari.</p>
+                </div>
+                
+                <div class="feature-card bg-white p-8 rounded-2xl shadow-lg" data-aos="fade-up" data-aos-delay="300">
+                    <div class="w-16 h-16 gold-gradient rounded-full flex items-center justify-center mb-4">
+                        <i data-feather="zap" class="w-8 h-8 text-white"></i>
+                    </div>
+                    <h3 class="font-display text-xl font-semibold mb-2">Easy Slip-On</h3>
+                    <p class="text-gray-600">Cukup slip-on dan siap beraktivitas tanpa ribet mengikat tali.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Gallery Section -->
+    <section id="gallery" class="py-20 bg-gray-100">
+        <div class="max-w-7xl mx-auto px-4">
+            <h2 class="font-display text-4xl font-bold text-center mb-12" data-aos="fade-up">
+                Galeri Produk
+            </h2>
+            
+            <div class="grid grid-cols-2 md:grid-cols-4 gap-4">
+                <img src="https://img.kwcdn.com/product/fancy/8dbe8af4-6d92-470a-9ec8-04e8e084887b.jpg?imageView2/2/w/800/q/70/format/webp" 
+                     class="gallery-item w-full h-48 object-cover rounded-lg" 
+                     onclick="openLightbox(this.src)" data-aos="zoom-in">
+                <img src="https://img.kwcdn.com/product/fancy/723acad3-5dc4-4eae-81f5-ddda9b5680fa.jpg?imageView2/2/w/800/q/70/format/webp" 
+                     class="gallery-item w-full h-48 object-cover rounded-lg" 
+                     onclick="openLightbox(this.src)" data-aos="zoom-in" data-aos-delay="100">
+                <img src="https://img.kwcdn.com/product/fancy/ba1a8674-e312-4cbe-aa9b-3752841f7d06.jpg?imageView2/2/w/800/q/70/format/webp" 
+                     class="gallery-item w-full h-48 object-cover rounded-lg" 
+                     onclick="openLightbox(this.src)" data-aos="zoom-in" data-aos-delay="200">
+                <img src="https://img.kwcdn.com/product/fancy/58b709b4-f0fe-4276-ab8d-f869fc067d1a.jpg?imageView2/2/w/800/q/70/format/webp" 
+                     class="gallery-item w-full h-48 object-cover rounded-lg" 
+                     onclick="openLightbox(this.src)" data-aos="zoom-in" data-aos-delay="300">
+                <img src="https://img.kwcdn.com/product/fancy/77507f9e-0058-4687-83fa-02b0d988d23f.jpg?imageView2/2/w/800/q/70/format/webp" 
+                     class="gallery-item w-full h-48 object-cover rounded-lg" 
+                     onclick="openLightbox(this.src)" data-aos="zoom-in" data-aos-delay="400">
+                <img src="https://img.kwcdn.com/product/fancy/market/22d0f640bdf3555c8ed7e53414fc454e_HYjZyPFgW9O0r.jpg?imageView2/2/w/800/q/70/format/webp" 
+                     class="gallery-item w-full h-48 object-cover rounded-lg" 
+                     onclick="openLightbox(this.src)" data-aos="zoom-in" data-aos-delay="500">
+                <img src="https://img.kwcdn.com/product/fancy/6bed4290-802d-4f00-9597-e606f72a851f.jpg?imageView2/2/w/800/q/70/format/webp" 
+                     class="gallery-item w-full h-48 object-cover rounded-lg" 
+                     onclick="openLightbox(this.src)" data-aos="zoom-in" data-aos-delay="600">
+                <img src="https://img.kwcdn.com/product/fancy/e726b9f6-50e8-474c-a227-d49120d33741.jpg?imageView2/2/w/800/q/70/format/webp" 
+                     class="gallery-item w-full h-48 object-cover rounded-lg" 
+                     onclick="openLightbox(this.src)" data-aos="zoom-in" data-aos-delay="700">
+            </div>
+        </div>
+    </section>
+
+    <!-- Order Section -->
+    <section id="order" class="py-20 bg-gradient-to-br from-gray-900 to-gray-700">
+        <div class="max-w-4xl mx-auto px-4">
+            <h2 class="font-display text-4xl font-bold text-center text-white mb-4" data-aos="fade-up">
+                Pesan Sekarang
+            </h2>
+            <p class="text-center text-gray-300 mb-12" data-aos="fade-up" data-aos-delay="200">
+                Pilih warna dan ukuran favorit Anda
+            </p>
+            
+            <div class="form-glass" data-aos="fade-up" data-aos-delay="300">
+                <!-- Color Selection -->
+                <div class="mb-6">
+                    <h3 class="font-display text-xl font-semibold text-white mb-4">Pilih Warna</h3>
+                    <div class="flex gap-4">
+                        <label class="relative">
+                            <input type="radio" name="color" value="PINK" class="sr-only" checked>
+                            <div class="w-20 h-20 rounded-full bg-pink-400 border-4 border-transparent hover:border-yellow-400 transition-all cursor-pointer flex items-center justify-center">
+                                <span class="text-white font-bold">PINK</span>
+                            </div>
+                        </label>
+                        <label class="relative">
+                            <input type="radio" name="color" value="BLACK" class="sr-only">
+                            <div class="w-20 h-20 rounded-full bg-black border-4 border-transparent hover:border-yellow-400 transition-all cursor-pointer flex items-center justify-center">
+                                <span class="text-white font-bold">BLACK</span>
+                            </div>
+                        </label>
+                    </div>
+                    <p class="text-sm text-gray-300 mt-2">GREEN & WHITE SOLD OUT</p>
+                </div>
+                
+                <!-- Size Selection -->
+                <div class="mb-6">
+                    <h3 class="font-display text-xl font-semibold text-white mb-4">Pilih Ukuran</h3>
+                    <div class="flex gap-4">
+                        <label class="size-selector">
+                            <input type="radio" name="size" value="37" class="sr-only">
+                            <span>37</span>
+                        </label>
+                        <label class="size-selector">
+                            <input type="radio" name="size" value="38" class="sr-only">
+                            <span>38</span>
+                        </label>
+                        <label class="size-selector">
+                            <input type="radio" name="size" value="39" class="sr-only">
+                            <span>39</span>
+                        </label>
+                        <label class="size-selector">
+                            <input type="radio" name="size" value="40" class="sr-only">
+                            <span>40</span>
+                        </label>
+                    </div>
+                    <p class="text-sm text-gray-300 mt-2">Size 37: 23cm | Size 38: 23.5cm | Size 39: 24cm | Size 40: 24.5cm</p>
+                </div>
+                
+                <!-- Order Form -->
+                <div id="order-form">
+                    <div class="ooef">
+                        <form class="orderonline-embed-form" data-username="nava" data-product-slug="waterproof-slip-on-boots" data-product-id="68b84b4d10099550820c7617" id="oo-embed-form-waterproof-slip-on-boots-5413" data-origin="orderonline">
+                            <div class="ooef-loader">
+                                <style>
+                                    .ooef-loader{visibility: hidden;opacity: 0;position: absolute;left: 0;right: 0;top: 0;bottom: 0;display: flex;justify-content: center;align-items: center;flex-direction: column;animation: ooLoadingIn 10s ease;-webkit-animation: ooLoadingIn 10s ease;animation-fill-mode: forwards;overflow: hidden}
+                                    @keyframes ooLoadingIn{0%{visibility: hidden;opacity: 0}20%{visibility: visible;opacity: 0}100%{visibility: visible;opacity: 1}}
+                                    @-webkit-keyframes ooLoadingIn{0%{visibility: hidden;opacity: 0}20%{visibility: visible;opacity: 0}100%{visibility: visible;opacity: 1}}
+                                    .ooef-loader>div,.ooef-loader>div:after{border-radius: 50%;width: 2.5rem;height: 2.5rem}
+                                    .ooef-loader>div{font-size: 10px;position: relative;text-indent: -9999em;border: .25rem solid #f5f5f5;border-left: .25rem solid #d4af37;-webkit-transform: translateZ(0);-ms-transform: translateZ(0);transform: translateZ(0);-webkit-animation: ooLoading 1.1s infinite linear;animation: ooLoading 1.1s infinite linear}
+                                    .ooef-loader.error>div{border-left: .25rem solid #ff4500;animation-duration: 5s}
+                                    @-webkit-keyframes ooLoading{0%{-webkit-transform: rotate(0);transform: rotate(0)}100%{-webkit-transform: rotate(360deg);transform: rotate(360deg)}}
+                                    @keyframes ooLoading{0%{-webkit-transform: rotate(0);transform: rotate(0)}100%{-webkit-transform: rotate(360deg);transform: rotate(360deg)}}
+                                </style>
+                                <div aria-live="polite" role="status"><div>Loading...</div></div>
+                            </div>
+                        </form>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="bg-gray-900 text-white py-12">
+        <div class="max-w-7xl mx-auto px-4">
+            <div class="grid md:grid-cols-4 gap-8">
+                <div>
+                    <h3 class="font-display text-xl font-bold mb-4">Premium Boots</h3>
+                    <p class="text-gray-400">Menyediakan boots berkualitas premium dengan desain fashionable untuk wanita modern.</p>
+                </div>
+                <div>
+                    <h4 class="font-semibold mb-4">Produk</h4>
+                    <ul class="space-y-2 text-gray-400">
+                        <li><a href="#" class="hover:text-yellow-400 transition">Boots Collection</a></li>
+                        <li><a href="#" class="hover:text-yellow-400 transition">New Arrivals</a></li>
+                        <li><a href="#" class="hover:text-yellow-400 transition">Best Sellers</a></li>
+                    </ul>
+                </div>
+                <div>
+                    <h4 class="font-semibold mb-4">Customer Service</h4>
+                    <ul class="space-y-2 text-gray-400">
+                        <li><a href="#" class="hover:text-yellow-400 transition">FAQ</a></li>
+                        <li><a href="#" class="hover:text-yellow-400 transition">Returns</a></li>
+                        <li><a href="#" class="hover:text-yellow-400 transition">Contact Us</a></li>
+                    </ul>
+                </div>
+                <div>
+                    <h4 class="font-semibold mb-4">Follow Us</h4>
+                    <div class="flex space-x-4">
+                        <a href="#" class="w-8 h-8 bg-gray-700 rounded-full flex items-center justify-center hover:bg-yellow-400 transition">
+                            <i data-feather="instagram" class="w-4 h-4"></i>
+                        </a>
+                        <a href="#" class="w-8 h-8 bg-gray-700 rounded-full flex items-center justify-center hover:bg-yellow-400 transition">
+                            <i data-feather="facebook" class="w-4 h-4"></i>
+                        </a>
+                        <a href="#" class="w-8 h-8 bg-gray-700 rounded-full flex items-center justify-center hover:bg-yellow-400 transition">
+                            <i data-feather="twitter" class="w-4 h-4"></i>
+                        </a>
+                    </div>
+                </div>
+            </div>
+            <div class="border-t border-gray-800 mt-8 pt-8 text-center text-gray-400">
+                <p>&copy; 2024 Premium Boots. All rights reserved.</p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Sticky CTA -->
+    <div class="sticky-cta">
+        <button class="btn-primary px-6 py-3 rounded-full font-semibold flex items-center gap-2" onclick="scrollToOrder()">
+            <i data-feather="shopping-cart" class="w-5 h-5"></i>
+            Pesan Sekarang
+        </button>
+    </div>
+
+    <!-- Lightbox -->
+    <div class="lightbox" id="lightbox">
+        <span class="close-lightbox" onclick="closeLightbox()">&times;</span>
+        <img id="lightbox-img" src="" alt="Product Image">
+    </div>
+
+    <!-- Scripts -->
+    <script src="https://unpkg.com/aos@2.3.1/dist/aos.js"></script>
+    <script>
+        // Initialize
+        AOS.init({
+            duration: 800,
+            once: true
+        });
+
+        feather.replace();
+
+        // Countdown Timer
+        function updateCountdown() {
+            const target = new Date();
+            target.setHours(23, 59, 59, 999);
+            
+            const now = new Date();
+            const difference = target - now;
+            
+            if (difference > 0) {
+                const hours = Math.floor(difference / (1000 * 60 * 60));
+                const minutes = Math.floor((difference % (1000 * 60 * 60)) / (1000 * 60));
+                const seconds = Math.floor((difference % (1000 * 60)) / 1000);
+                
+                document.getElementById('hours').textContent = hours.toString().padStart(2, '0');
+                document.getElementById('minutes').textContent = minutes.toString().padStart(2, '0');
+                document.getElementById('seconds').textContent = seconds.toString().padStart(2, '0');
+            }
+        }
+        
+        setInterval(updateCountdown, 1000);
+        updateCountdown();
+
+        // Sticky CTA
+        window.addEventListener('scroll', () => {
+            const stickyCta = document.querySelector('.sticky-cta');
+            if (window.scrollY > 500) {
+                stickyCta.classList.add('show');
+            } else {
+                stickyCta.classList.remove('show');
+            }
+        });
+
+        // Scroll to Order
+        function scrollToOrder() {
+            document.getElementById('order').scrollIntoView({ behavior: 'smooth' });
+        }
+
+        // Lightbox
+        function openLightbox(src) {
+            const lightbox = document.getElementById('lightbox');
+            const lightboxImg = document.getElementById('lightbox-img');
+            lightboxImg.src = src;
+            lightbox.style.display = 'flex';
+            document.body.style.overflow = 'hidden';
+        }
+
+        function closeLightbox() {
+            const lightbox = document.getElementById('lightbox');
+            lightbox.style.display = 'none';
+            document.body.style.overflow = 'auto';
+        }
+
+        // Size selection
+        document.querySelectorAll('.size-selector').forEach(selector => {
+            selector.addEventListener('click', function() {
+                document.querySelectorAll('.size-selector').forEach(s => s.classList.remove('active'));
+                this.classList.add('active');
+            });
+        });
+
+        // OrderOnline Embed
+        if (typeof xLogError != 'function') {
+            var xLogError = function(error) {
+                var req = new XMLHttpRequest();
+                var payload = JSON.stringify({
+                    url: document.location.href,
+                    line: error.line,
+                    stack: error.stack
+                });
+                var params = 'message=' + encodeURIComponent(error.name) + '&payload=' + encodeURIComponent(payload) + '&type=embed&level=error';
+                req.open('POST', 'https://api.orderonline.id/log', true);
+                req.setRequestHeader('Content-type', 'application/x-www-form-urlencoded');
+                req.send(params);
+            };
+        }
+        
+        try {
+            if (typeof xEmbedScript != 'function') {
+                var xEmbedScript = function() {
+                    ! function(w, d, e, v, id, t, s) {
+                        if (d.getElementById(id)) return;
+                        t = d.createElement(e);
+                        t.async = !0;
+                        t.src = v;
+                        t.id = id;
+                        s = d.getElementsByTagName(e)[0];
+                        s.parentNode.insertBefore(t, s);
+                    }(window, document, 'script', 'https://cdn.orderonline.id/js/embed-v2-slim.min.js?v=8.0.4', 'oo-embed-js');
+                };
+            }
+            
+            if (typeof xEmbedInit != 'function') {
+                var xEmbedInit = function(w, n) {
+                    if (w.ooe) return;
+                    n = w.ooe = function() {
+                        n.callMethod ? n.callMethod.apply(n, arguments) : n.queue.push(arguments)
+                    };
+                    if (!w._ooe) w._ooe = n;
+                    n.push = n;
+                    n.loaded = !0;
+                    n.version = '8.0.4';
+                    n.queue = [];
+                };
+            }
+            
+            xEmbedInit(window);
+            ooe('setup', 'redirect', 'https://nava.orderonline.id');
+            ooe('init', '5f119cd08dcbdb2737678706', '68b84b4d10099550820c7617', '68b84b4d10099550820c7618', 'oo-embed-form-waterproof-slip-on-boots-5413', {
+                "mode": "page",
+                "action": "Klik untuk pemesanan",
+                "title": "Form Pemesanan",
+                "triggerPixel": true,
+                "triggerGtm": false
+            });
+            
+            if (!window.jQuery) {
+                ! function(w, d, e, v, id, t, s) {
+                    if (d.getElementById(id)) return;
+                    t = d.createElement(e);
+                    t.async = !0;
+                    t.src = v;
+                    t.id = id;
+                    t.addEventListener('load', xEmbedScript);
+                    s = d.getElementsByTagName(e)[0];
+                    s.parentNode.insertBefore(t, s);
+                }(window, document, 'script', 'https://cdn.orderonline.id/js/vendor/jquery.min.js', 'oo-embed-jquery');
+            } else {
+                xEmbedScript();
+            }
+        } catch (e) {
+            xLogError(e);
+            throw e;
+        }
+    </script>
+</body>
+</html>
